@@ -1,4 +1,4 @@
-# Archi Pole Sud ![Statut](https://img.shields.io/badge/Statut-En%20cours-yellow)
+# Archi Pole Sud ![Statut](https://img.shields.io/badge/Statut-Terminé-green)
 
 Pour notre projet T3 (en 2e année de BUT Informatique), nous avons développé un **jeu sérieux** intitulé **ArchiPoleSud**.  
 Un jeu sérieux en **2D** où le joueur incarne un architecte chargé de rénover la **station polaire Concordia**. Il doit concevoir des espaces adaptés à un **environnement extrême, confiné et multinational** (français, italien etc.).
@@ -32,7 +32,7 @@ Projet réalisé dans le cadre du BUT Informatique (2e année, T3).
 
 - **Bennounas Fella** – Développement, Graphismes  
 - **Meral Elif** – Développement, Graphismes   
-- **Boudra Diya** – Développement
+- **Boudraa Diya** – Développement
 - **Fenard Aymeric** – Développement
 
 
